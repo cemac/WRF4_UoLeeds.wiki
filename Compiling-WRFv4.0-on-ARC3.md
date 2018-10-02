@@ -19,7 +19,7 @@ Note that in the case of ARC3, we will be using netcdf v4.4.1, the Intel Fortran
 
 Given the size of the WRF installation, it is advisable to build the model within your /nobackup directory. _**Remember that files on /nobackup are automatically deleted if they reach a limit of 90 days without being accessed, so it is advisable to set up a cron job that ma kes use of the 'touch' command to prevent files from being removed.**_
 
-First we need to download the WRF source code. Change to your /nobackup directory (/nobackup/<username>) and create a new sub-dire ctory called 'WRFV4'. Change into this directory and enter the following commands:
+First we need to download the WRF source code. Change to your /nobackup directory (/nobackup/<username>) and create a new sub-directory called 'WRFV4'. Change into this directory and enter the following commands:
 
 <pre>   wget http://www2.ucar.edu/wrf/src/WRFV4.0.TAR.gz
    wget http://www2.ucar.edu/wrf/src/WPSV4.0.TAR.gz
