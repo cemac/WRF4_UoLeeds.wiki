@@ -4,7 +4,7 @@
 
 These instructions describe how to run WRFv4 on ARC3 from any of the existing earwrfxx teaching accounts. To date, the WRFv4 installation has been tested successfully using four specific case studies – the two single domain cases from the on-line WRF tutorial (the January 2000 Nor’easter cyclone and Hurricane Katrina) as well as dummyfc and the forecast case from 2017. 
 
-The WRFv4 build itself currently resides on ARC3 at  `/nobackup/earcdea/WRFv4`,although this is effectively ‘hidden’ from the user in an attempt to keep things as simple as possible when running the model. For reference, full details of the compilation methodology are available at http://homepages.see.leeds.ac.uk/~earcdea/WRF/WRFv4_on_ARC3.html
+The WRFv4 build itself currently resides on ARC3 at  `/nobackup/earcdea/WRFv4`,although this is effectively ‘hidden’ from the user in an attempt to keep things as simple as possible when running the model. For reference, see the wiki Page 'Compiling WRFv4 on ARC3' for full details of the compilation methodology. 
 
 ## Instructions
 
