@@ -13,7 +13,7 @@ The basic requirements for installing WRF on a HPC system are listed below:
 *   A suitable Fortran compiler;
 *   An implementation of the Message Passing Interface (MPI), to allow WRF to run across multiple processors.
 
-Note that in the case of ARC3, we will be using netcdf v4.4.1, the Intel Fortran Compiler V17.0, and the OpenMPI library ([https://www.open-mpi.org/](https://www.open-mpi.org/)). These are already available as modules on ARC3; mo re details are given in the instructions below.
+Note that in the case of ARC3, we will be using netcdf v4.4.1, the Intel Fortran Compiler V17.0, and the OpenMPI library ([https://www.open-mpi.org/](https://www.open-mpi.org/)). These are already available as modules on ARC3; more details are given in the instructions below.
 
 **Compilation Instructions**
 
@@ -49,7 +49,7 @@ This indicates that the intel fortran compiler V17.0.1 (`intel/17.0.1`), along w
    module load hdf5
 </pre>
 
-Next, we need to set some environment variables, to enable large file support and to tell WRF the location of the netcdf and intel libra ries. Enter the lines below directly at the command line:
+Next, we need to set some environment variables, to enable large file support and to tell WRF the location of the netcdf and intel libraries. Enter the lines below directly at the command line:
 
 <pre>   export WRFIO_NCD_LARGE_FILE_SUPPORT=1
    export NETCDF=/apps/developers/libraries/netcdf/4.4.1/1/intel-17.0.1-openmpi-2.0.2
@@ -106,7 +106,7 @@ Output from the compilation will be saved in a text file called `compile_wrf.log
 <pre>   grep Error compile_wrf.log
 </pre>
 
-Compilation can take around 2 hours. If you have set up your submission script correctly, you should receive email notifications when the script starts to run and when it has completed. If it has finished successfully, you should see something similar to the following at the b ottom of your `compile_wrf.log` file:
+Compilation can take around 2 hours. If you have set up your submission script correctly, you should receive email notifications when the script starts to run and when it has completed. If it has finished successfully, you should see something similar to the following at the bottom of your `compile_wrf.log` file:
 
 <pre>                     Executables successfully built
 
@@ -132,7 +132,7 @@ When prompted, select option 19 - `Intel x86_64, Intel compiler (dmpar)`. This s
 
 Save your changes and exit.
 
-Just as we did for WRF, it is good practice to compile WPS as a serial job, even though it does not require nearly as much memory or wal lclock time as the main WRF program. An example script, `compile_wps.sh`, for compiling WPS is given below:
+Just as we did for WRF, it is good practice to compile WPS as a serial job, even though it does not require nearly as much memory or wallclock time as the main WRF program. An example script, `compile_wps.sh`, for compiling WPS is given below:
 
 <pre>   # Run with current set of modules and in current directory
    #$ -cwd -V
@@ -161,7 +161,7 @@ Submit the serial job as before using `qsub`:
 
 <pre>   qsub ./compile_wps.sh</pre>
 
-Upon successful completion, you should see three soft links with the `WPS` directory corresponding to the three main WPS tools, n amely geogrid, ungrib and metgrid:
+Upon successful completion, you should see three soft links with the `WPS` directory corresponding to the three main WPS tools, namely geogrid, ungrib and metgrid:
 
 <pre>   lrwxrwxrwx 1 earcdea EAR       23 Jul  9 12:13 geogrid.exe -> geogrid/src/geogrid.exe
    lrwxrwxrwx 1 earcdea EAR       21 Jul  9 12:14 ungrib.exe -> ungrib/src/ungrib.exe
@@ -223,7 +223,7 @@ It is recommended to have NCL installed within your environment, since some of t
 
 At some point you will want to start creating your own case studies using WRF, for which you will need to provide the model with relevant input data (e.g. analysis products from the archives of operational Met services) to generate initial conditions and boundary conditions fo r your domains. The UCAR Research Data Archive (RDA) is a useful source of global analyses (see [https://rda.ucar.edu/index.html](https://rda.ucar.edu/index.html)). This data is free to download; it only requires you to register for their services first.
 
-A useful global dataset is the NCEP GFS 0.25 Degree Global Forecast Grids Historical Archive (starting from 2015-01-15). This can be fou nd by visiting the UCAR RDA website and typing 'GFS' into the 'DataSet Search' dialog box. Once you have found the dataset, it can be downlo aded by going to 'Data Access', then selecting 'Web File Listing' under 'Web Server Holdings'. Then select 'Complete File List', and the yea r of interest (2015 - present). You can then select a specific day to retrieve the data for. For analysis products, choose the files that en d in `f000.grib2`.
+A useful global dataset is the NCEP GFS 0.25 Degree Global Forecast Grids Historical Archive (starting from 2015-01-15). This can be fou nd by visiting the UCAR RDA website and typing 'GFS' into the 'DataSet Search' dialog box. Once you have found the dataset, it can be downlo aded by going to 'Data Access', then selecting 'Web File Listing' under 'Web Server Holdings'. Then select 'Complete File List', and the year of interest (2015 - present). You can then select a specific day to retrieve the data for. For analysis products, choose the files that end in `f000.grib2`.
 
 There is also a 0.5 degree global GFS analysis product that is available from [https://www.ncdc.noaa.gov/data-access/model-data/model-dataset s/global-forcast-system-gfs](https://www.ncdc.noaa.gov/data-access/model-data/model-datasets/global-forcast-system-gfs), that spans the period 1 Jan 2007 - present.
 
