@@ -4,7 +4,7 @@
 
 These instructions describe how to run WRFv4 on ARC3 from any of the existing earwrfxx teaching accounts. To date, the WRFv4 installation has been tested successfully using four specific case studies – the two single domain cases from the on-line WRF tutorial (the January 2000 Nor’easter cyclone and Hurricane Katrina) as well as dummyfc and the forecast case from 2017. 
 
-The WRFv4 build itself currently resides on ARC3 at  `/nobackup/earcdea/WRFv4`,although this is effectively ‘hidden’ from the user in an attempt to keep things as simple as possible when running the model. For reference, see the wiki Page 'Compiling WRFv4 on ARC3' for full details of the compilation methodology. 
+The WRFv4 build itself currently resides on ARC3 at  `/nobackup/earwrfa/WRFv4`,although this is effectively ‘hidden’ from the user in an attempt to keep things as simple as possible when running the model. For reference, see the wiki Page 'Compiling WRFv4 on ARC3' for full details of the compilation methodology. 
 
 ## Instructions
 
@@ -14,7 +14,7 @@ The WRFv4 build itself currently resides on ARC3 at  `/nobackup/earcdea/WRFv4`,a
 
 2) We now need to run a simple shell script to configure our environment for running WRF. Enter the following at the command prompt:
 
-         . ~earcdea/WRFv4/WRFv4_setup_env.sh
+         . ~earwrfa/WRFv4/WRFv4_setup_env.sh
 
 Note that the `.` at the start, followed by a space, is crucial since it ensures that the settings are applied within the current shell session. This script does two things – firstly, it sets the paths to the pre-compiled WRF and WPS executables, along with some essential libraries and other dependencies that are required during run-time. Secondly, it creates two directories within `/nobackup/$USER/WRFv4`, namely `WRFv4_Katrina_test_env` and `WRFv4_dummyfc_test_env`, one for each case study. These are the directories from which you will execute the model, and where the output files will be generated. They can be thought of as self-contained local test environments for configuring and running the model. Note that if a user wants to deviate away from either of these pre-defined case studies and create their own, this can be achieved by simply taking a copy of either  `WRFv4_Katrina_test_env` or  `WRFv4_dummyfc_test_env`, re-naming it as appropriate, and then modifying the content of the namelist files as necessary. 
 
@@ -30,9 +30,9 @@ In most cases, it is OK to run the WPS executables interactively on the login no
 
 The WRF executables, `real.exe` and `wrf.exe`, should be run using the batch submission scripts `run_real.sh` and `run_wrf.sh`, that reside within `WRF/test/em_real` for each case study.
 
-GRIB input data is available on ARC3 for each of the case studies at `/nobackup/earcdea/WRF_case_studies`. You can link to these GRIB files using the `link_grib.csh` script within the `WPS` sub-directory.
+GRIB input data is available on ARC3 for each of the case studies at `/nobackup/earwrfa/WRF_case_studies`. You can link to these GRIB files using the `link_grib.csh` script within the `WPS` sub-directory.
 
-NCL has been installed under the `earcdea` account on ARC3, using miniconda. It can be used to run the `plotgrids_new.ncl` script, which is useful for visualising domains. To make use of ncl, you must first activate the ncl environment by typing the following:
+NCL has been installed under the `earwrfa` account on ARC3, using miniconda. It can be used to run the `plotgrids_new.ncl` script, which is useful for visualising domains. To make use of ncl, you must first activate the ncl environment by typing the following:
 
 		source activate ncl_stable
 
