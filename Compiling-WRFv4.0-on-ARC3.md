@@ -1,8 +1,8 @@
-# Compiling and running WRFv4.0 on ARC3
+# Guide to compiling WRFv4.0 on ARC3
 
-These instructions describe the methodology behind the installation of WRFv4.0 on the University of Leeds HPC facility, ARC3 [http://www.arc.leeds.ac.uk](http://www.arc.leeds.ac.uk)
+These instructions describe the methodology behind the installation of WRFv4.0 under the `earwrfa` account on the University of Leeds HPC facility, ARC3 [http://www.arc.leeds.ac.uk](http://www.arc.leeds.ac.uk). 
 
-If you do not already have an account on ARC3, you can request one by following the instructions at [http://arc.leeds.ac.uk/apply/getting-an-account/](http://arc.leeds.ac.uk/apply/getting-an-account/)
+This page can also be used by University of Leeds researchers who wish to build their own version of WRFv4 on ARC3. In such cases, applications for an account on ARC3 can be made by following the instructions at [http://arc.leeds.ac.uk/apply/getting-an-account/](http://arc.leeds.ac.uk/apply/getting-an-account/)
 
 **Requirements**
 
@@ -13,7 +13,7 @@ The basic requirements for installing WRF on a HPC system are listed below:
 *   A suitable Fortran compiler;
 *   An implementation of the Message Passing Interface (MPI), to allow WRF to run across multiple processors.
 
-Note that in the case of ARC3, we will be using netcdf v4.4.1, the Intel Fortran Compiler V17.0, and the OpenMPI library ([https://www.open-mpi.org/](https://www.open-mpi.org/)). These are already available as modules on ARC3; more details are given in the instructions below.
+The WRFv4 installation on `earwrfa` uses netcdf v4.4.1, the Intel Fortran Compiler V17.0, and the OpenMPI library ([https://www.open-mpi.org/](https://www.open-mpi.org/)). These are already available as modules on ARC3; more details are given in the instructions below.
 
 **Compilation Instructions**
 
@@ -21,14 +21,8 @@ Given the size of the WRF installation, it is advisable to build the model withi
 
 First we need to download the WRF source code. Change to your /nobackup directory (/nobackup/<username>) and create a new sub-directory called 'WRFV4'. Change into this directory and enter the following commands:
 
-<pre>   wget http://www2.ucar.edu/wrf/src/WRFV4.0.TAR.gz
-   wget http://www2.ucar.edu/wrf/src/WPSV4.0.TAR.gz
-</pre>
-
-Unzip the tarballs and extract the files using the tar command:
-
-<pre>   tar -xzvf WRFV4.0.TAR.gz
-   tar -xzvf WPSV4.0.TAR.gz
+<pre>   git clone --branch v4.0 https://github.com/wrf-model/WRF
+   git clone --branch v4.0 https://github.com/wrf-model/WPS
 </pre>
 
 The `ls` command should now reveal two new directories: `WRF` and `WPS`. Change to the `WRF` directory using `cd WRF`
@@ -37,7 +31,7 @@ Now type:
 
 <pre>   module list</pre>
 
-to reveal which modules are already loaded by default. You should see something similar to the follo wing:
+to reveal which modules are already loaded by default. You should see something similar to the following:
 
 <pre>   Currently Loaded Modulefiles:
      1) licenses        2) sge             3) intel/17.0.1    4) openmpi/2.0.2   5) user

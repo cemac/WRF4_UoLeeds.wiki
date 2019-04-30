@@ -1,10 +1,13 @@
-# Running WRFv4 on ARC3: User documentation
+# Running WRFv4 on ARC3 for undergraduate teaching
 
 ### Chris Dearden, CEMAC
 
-These instructions describe how to run WRFv4 on ARC3 from any of the existing earwrfxx teaching accounts. To date, the WRFv4 installation has been tested successfully using four specific case studies – the two single domain cases from the on-line WRF tutorial (the January 2000 Nor’easter cyclone and Hurricane Katrina) as well as dummyfc and the forecast case from 2017. 
+These notes describe how to run WRFv4 on ARC3 from any of the existing `earwrfxx` teaching accounts, using a pre-built version of the model. The WRFv4 build itself currently resides on ARC3 at  `/nobackup/earwrfa/WRFv4`, although this is effectively hidden from the students in an attempt to keep things as simple as possible.
 
-The WRFv4 build itself currently resides on ARC3 at  `/nobackup/earwrfa/WRFv4`,although this is effectively ‘hidden’ from the user in an attempt to keep things as simple as possible when running the model. For reference, see the wiki Page 'Compiling WRFv4 on ARC3' for full details of the compilation methodology. 
+For those interested in the compilaton methodology, the exact details can be found [on this page](https://github.com/cemac/WRF4_UoLeeds/wiki/Compiling-WRFv4.0-on-ARC3). If you are a University of Leeds researcher and are interested in running WRFv4 on ARC3, it is recommended that you follow the compilation guide to build a local version of WRFv4 under your own ARC3 account instead of running from the central build.
+
+To date, the WRFv4 installation under the `earwrfa` account has been tested successfully using four specific case studies – the two single domain cases from the on-line WRF tutorial (the January 2000 Nor’easter cyclone and Hurricane Katrina) as well as dummyfc and the forecast case from 2017. 
+
 
 ## Instructions
 
@@ -43,4 +46,6 @@ You can then run ncl scripts, e.g. from within the `WPS` sub-directory, type:
 You must come out of the ncl miniconda environment before attempting to run WRF; this is achieved by typing:
 
 		source deactivate
+
+A copy of the documentation used by the students in class is [available here](files/WRF_student_user_doc_2018.pdf "Student User Guide PDF")
 
