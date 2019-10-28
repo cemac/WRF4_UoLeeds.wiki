@@ -20,4 +20,4 @@
 
 :hammer: [Compiling](Compiling-WRFv4.0-on-ARC3)
 
-:book: [User Guide](WRFv4-on-ARC3:-User-documentation)
+:book: [User Guide](https://github.com/cemac/WRF4_UoLeeds/wiki/WRFv4-on-ARC3:-User-documentation)
