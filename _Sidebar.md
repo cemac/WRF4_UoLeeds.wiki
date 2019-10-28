@@ -14,10 +14,10 @@
 
 :1234: [Initialization Data](WPS)
 
-* [Met Data](MetData)
+:dash: [Met Data](MetData)
 
 # Teaching
 
-* [Compiling](https://github.com/cemac/WRF4_UoLeeds/wiki/Compiling-WRFv4.0-on-ARC3)
+:hammer: [Compiling](https://github.com/cemac/WRF4_UoLeeds/wiki/Compiling-WRFv4.0-on-ARC3)
 
-* [User Guide](https://github.com/cemac/WRF4_UoLeeds/wiki/WRFv4-on-ARC3:-User-documentation)
+:book: [User Guide](https://github.com/cemac/WRF4_UoLeeds/wiki/WRFv4-on-ARC3:-User-documentation)
