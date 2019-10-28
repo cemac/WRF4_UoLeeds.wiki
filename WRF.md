@@ -12,7 +12,7 @@ Although the model is already on ARC please register to help NCAR prove WRF's wo
   * [Data](WRF-Data)
 * WRF 
   * [Benchmarks](Benchmarks)
-  * [Tip and Tricks](WRF-Tips-and-Tricks]
+  * [ARC Tips and Tricks](ARC-Tips-and-Tricks)
 * [Tools](Tools)
 
 ## Useful information
@@ -25,7 +25,7 @@ Although the model is already on ARC please register to help NCAR prove WRF's wo
   * [Dynamics](Dynamics)
   * [Nesting](WRF-Nesting)
   * [Benchmarks](Benchmarks)
-  * [Tip and Tricks](WRF-Tips-and-Tricks]
+  * [WRF Tips and Tricks](WRF-Tips-and-Tricks)
   * [Extra](WRF-Extra)
 * [Post Processing](WRF-PostProcessing)
 
