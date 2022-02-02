@@ -19,7 +19,9 @@ To date, the WRFv4 installation under the `earwrfa` account has been tested succ
 
          . ~earwrfa/WRFv4/WRFv4_setup_env.sh
 
-Note that the `.` at the start, followed by a space, is crucial since it ensures that the settings are applied within the current shell session. This script does two things – firstly, it sets the paths to the pre-compiled WRF and WPS executables, along with some essential libraries and other dependencies that are required during run-time. Secondly, it creates two directories within `/nobackup/$USER/WRFv4`, namely `WRFv4_Katrina_test_env` and `WRFv4_dummyfc_test_env`, one for each case study. These are the directories from which you will execute the model, and where the output files will be generated. They can be thought of as self-contained local test environments for configuring and running the model. Note that if a user wants to deviate away from either of these pre-defined case studies and create their own, this can be achieved by simply taking a copy of either  `WRFv4_Katrina_test_env` or  `WRFv4_dummyfc_test_env`, re-naming it as appropriate, and then modifying the content of the namelist files as necessary. 
+Note that the `.` at the start, followed by a space, is crucial since it ensures that the settings are applied within the current shell session. This script does two things – firstly, it sets the paths to the pre-compiled WRF and WPS executables, along with some essential libraries and other dependencies that are required during run-time. Secondly, it creates two directories within `/nobackup/$USER/WRFv4`, namely `WRFv4_Katrina_test_env` and `WRFv4_dummyfc_test_env`, one for each case study. These are the directories from which you will execute the model, and where the output files will be generated. They can be thought of as self-contained local test environments for configuring and running the model. Note that if a user wants to deviate away from either of these pre-defined case studies and create their own, this can be achieved by simply taking a copy of either  `WRFv4_Katrina_test_env` or  `WRFv4_dummyfc_test_env`, re-naming it as appropriate, and then modifying the content of the namelist files as necessary.
+
+**NB for first session of the course check `WRFv4_Katrina_test_env` or  `WRFv4_dummyfc_test_env` do not already exist else fresh instances will not be initiated and you will**
 
 3) Listing the contents of `WRFv4_Katrina_test_env` should reveal two sub-directories: `WRF` and `WPS`. This mimics the directory structure of a full WRF installation, but they only contain copies of the namelists and other essential files that are required during run-time. The same sub-directories also exist within  `WRFv4_dummyfc_test_env`, the only difference being the settings used in the namelist files, which are case dependent. No changes are required to either `namelist.wps` or `namelist.input` in order to run the case studies – they have already been tested for numerical stability and should run ‘out of the box’.
 
@@ -35,17 +37,11 @@ The WRF executables, `real.exe` and `wrf.exe`, should be run using the batch sub
 
 GRIB input data is available on ARC3 for each of the case studies at `/nobackup/earwrfa/WRF_case_studies`. You can link to these GRIB files using the `link_grib.csh` script within the `WPS` sub-directory.
 
-NCL has been installed under the `earwrfa` account on ARC3, using miniconda. It can be used to run the `plotgrids_new.ncl` script, which is useful for visualising domains. To make use of ncl, you must first activate the ncl environment by typing the following:
-
-		source activate ncl_stable
 
 You can then run ncl scripts, e.g. from within the `WPS` sub-directory, type:
 
 		ncl util/plotgrids_new.ncl 
 
-You must come out of the ncl miniconda environment before attempting to run WRF; this is achieved by typing:
-
-		source deactivate
 
 A copy of the documentation used by the students in class is [available here](files/WRF_student_user_doc_2018.pdf "Student User Guide PDF")
 
