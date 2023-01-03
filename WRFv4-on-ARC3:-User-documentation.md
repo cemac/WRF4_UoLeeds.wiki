@@ -2,9 +2,9 @@
 
 ### Chris Dearden, CEMAC
 
-These notes describe how to run WRFv4 on ARC3 from any of the existing `earwrfxx` teaching accounts, using a pre-built version of the model. The WRFv4 build itself currently resides on ARC3 at  `/nobackup/earwrfa/WRFv4`, although this is effectively hidden from the students in an attempt to keep things as simple as possible.
+These notes describe how to run WRFv4 on ARC3 or ARC4, from your account using the centrally installed WRF and WPS and stored test case data.
 
-For those interested in the compilaton methodology, the exact details can be found [on this page](https://github.com/cemac/WRF4_UoLeeds/wiki/Compiling-WRFv4.0-on-ARC3). If you are a University of Leeds researcher and are interested in running WRFv4 on ARC3, it is recommended that you follow the compilation guide to build a local version of WRFv4 under your own ARC3 account instead of running from the central build.
+For those interested in the compilation methodology, the exact details can be found [on this page](https://github.com/cemac/WRF4_UoLeeds/wiki/Compiling-WRFv4.0-on-ARC3). If you are a University of Leeds researcher and are interested in running WRFv4 on ARC3, it is recommended that you follow the compilation guide to build a local version of WRFv4 under your own ARC3 account instead of running from the central build.
 
 To date, the centrally installed WRF has been successfully used in teaching for four specific case studies – the two single domain cases from the on-line WRF tutorial (the January 2000 Nor’easter cyclone and Hurricane Katrina) as well as dummyfc and the forecast case from 2017. 
 
@@ -27,7 +27,7 @@ Note that the `.` at the start, followed by a space, is crucial since it ensures
 
 4) Choose one of the two test case directories, and change into the WPS sub-directory. From here, you can proceed to run the test case by following the steps in the on-line tutorial as a guide (http://www2.mmm.ucar.edu/wrf/OnLineTutorial/CASES/SingleDomain/index.html). Before doing so, please note the following important points:
 
-Once you have run the shell script in step #2,, the WPS executables (`geogrid`, `ungrib` and `metgrid`) and WPS utilities (`g1print` and `rd_intermediate`) will be available to you from the command line, and are invoked simply by typing the executable name without the `.` at the beginning, e.g.
+Once you have run the shell script in step #2, the WPS executables (`geogrid`, `ungrib` and `metgrid`) and WPS utilities (`g1print` and `rd_intermediate`) will be available to you from the command line, and are invoked simply by typing the executable name without the `.` at the beginning, e.g.
 
 		geogrid.exe 
 
@@ -35,7 +35,7 @@ In most cases, it is OK to run the WPS executables interactively on the login no
 
 The WRF executables, `real.exe` and `wrf.exe`, should be run using the batch submission scripts `run_real.sh` and `run_wrf.sh`, that reside within `WRF/test/em_real` for each case study.
 
-GRIB input data is available on ARC3 for each of the case studies at `/nobackup/earwrfa/WRF_case_studies`. You can link to these GRIB files using the `link_grib.csh` script within the `WPS` sub-directory.
+GRIB input data is available on ARC3 for each of the case studies at `nobackup/WRF/Teaching/WRFv4/WRF_case_studies/<case-study>/GRB/`. You can link to these GRIB files using the `link_grib.csh` script within the `WPS` sub-directory.
 
 
 You can then run ncl scripts, e.g. from within the `WPS` sub-directory, type:
