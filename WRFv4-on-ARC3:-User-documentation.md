@@ -11,19 +11,19 @@ To date, the WRFv4 installation under the `earwrfa` account has been tested succ
 
 ## Instructions
 
-1) First, log in to ARC3 using one of the wrf training accounts, e.g.
+1) First, log in to ARC3 using.
 
-          ssh -X earwrf11@arc3.leeds.ac.uk
+          ssh -X <username>@arc3.leeds.ac.uk
 
 2) We now need to run a simple shell script to configure our environment for running WRF. Enter the following at the command prompt:
 
-         . ~earwrfa/WRFv4/WRFv4_setup_env.sh
+         . /nobackup/WRF/Teaching/WRFv4/WRFv4_setup_env.sh
 
 Note that the `.` at the start, followed by a space, is crucial since it ensures that the settings are applied within the current shell session. This script does two things – firstly, it sets the paths to the pre-compiled WRF and WPS executables, along with some essential libraries and other dependencies that are required during run-time. Secondly, it creates two directories within `/nobackup/$USER/WRFv4`, namely `WRFv4_Katrina_test_env` and `WRFv4_dummyfc_test_env`, one for each case study. These are the directories from which you will execute the model, and where the output files will be generated. They can be thought of as self-contained local test environments for configuring and running the model. Note that if a user wants to deviate away from either of these pre-defined case studies and create their own, this can be achieved by simply taking a copy of either  `WRFv4_Katrina_test_env` or  `WRFv4_dummyfc_test_env`, re-naming it as appropriate, and then modifying the content of the namelist files as necessary.
 
 **NB for first session of the course check `WRFv4_Katrina_test_env` or  `WRFv4_dummyfc_test_env` do not already exist else fresh instances will not be initiated and you will need to remove the old WRFv4 folder**
 
-3) Listing the contents of `WRFv4_Katrina_test_env` should reveal two sub-directories: `WRF` and `WPS`. This mimics the directory structure of a full WRF installation, but they only contain copies of the namelists and other essential files that are required during run-time. The same sub-directories also exist within  `WRFv4_dummyfc_test_env`, the only difference being the settings used in the namelist files, which are case dependent. No changes are required to either `namelist.wps` or `namelist.input` in order to run the case studies – they have already been tested for numerical stability and should run ‘out of the box’.
+3) Listing the contents of `WRFv4_Katrina_test_env` should reveal two sub-directories: `WRF` and `WPS`. This mimics the directory structure of a full WRF installation, but they only contain copies of the namelists and other essential files that are required during run-time. The same sub-directories also exist within  `WRFv4_dummyfc_test_env`, the only difference being the settings used in the namelist files, which are case-dependent. No changes are required to either `namelist.wps` or `namelist.input` in order to run the case studies – they have already been tested for numerical stability and should run ‘out of the box’.
 
 4) Choose one of the two test case directories, and change into the WPS sub-directory. From here, you can proceed to run the test case by following the steps in the on-line tutorial as a guide (http://www2.mmm.ucar.edu/wrf/OnLineTutorial/CASES/SingleDomain/index.html). Before doing so, please note the following important points:
 
