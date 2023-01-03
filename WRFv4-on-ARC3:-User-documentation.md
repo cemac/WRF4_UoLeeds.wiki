@@ -6,7 +6,7 @@ These notes describe how to run WRFv4 on ARC3 from any of the existing `earwrfxx
 
 For those interested in the compilaton methodology, the exact details can be found [on this page](https://github.com/cemac/WRF4_UoLeeds/wiki/Compiling-WRFv4.0-on-ARC3). If you are a University of Leeds researcher and are interested in running WRFv4 on ARC3, it is recommended that you follow the compilation guide to build a local version of WRFv4 under your own ARC3 account instead of running from the central build.
 
-To date, the WRFv4 installation under the `earwrfa` account has been tested successfully using four specific case studies – the two single domain cases from the on-line WRF tutorial (the January 2000 Nor’easter cyclone and Hurricane Katrina) as well as dummyfc and the forecast case from 2017. 
+To date, the centrally installed WRF has been successfully used in teaching for four specific case studies – the two single domain cases from the on-line WRF tutorial (the January 2000 Nor’easter cyclone and Hurricane Katrina) as well as dummyfc and the forecast case from 2017. 
 
 
 ## Instructions
