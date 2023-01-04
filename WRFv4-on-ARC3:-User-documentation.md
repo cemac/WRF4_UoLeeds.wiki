@@ -43,5 +43,5 @@ You can then run ncl scripts, e.g. from within the `WPS` sub-directory, type:
 		ncl util/plotgrids_new.ncl 
 
 
-A copy of the documentation used by the students in class is [available here](files/WRF_student_user_doc_2018.pdf "Student User Guide PDF")
+A copy of the documentation used by the students in class is [available here](files/WRF_student_user_doc_2022.pdf "Student User Guide PDF")
 
