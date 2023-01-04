@@ -1,8 +1,6 @@
 # WRF at Leeds
 
-:construction:  Documentation under construction  :construction: 
-
-Overview of Leeds WRFotron and CEMAC supported builds on Arc
+Overview of Leeds WRFotron and CEMAC-supported builds on Arc
 
 ## Teaching
 
